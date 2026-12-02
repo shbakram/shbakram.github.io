@@ -12,7 +12,7 @@ I received the **Fulbright Scholarship** from the U.S. government (*2007–2009*
 I am interested in **computer systems** in general and **memory and storage systems** in particular. My research approach intersects the boundary between the **hardware, OS, and language runtime**.
 {: .bio}
 
-I lead the **V**ertically **I**ntegrated **C**omputer **S**ystems (**VICS**) research group. I serve on the reviewing committees of top-tier computer architecture, systems, and programming language conferences, including **MICRO, HPCA, ISCA, and ASPLOS**.
+I lead the **V**ertically **I**ntegrated **C**omputer **S**ystems (**VICS**) research group. 
 {: .bio}
 
 I serve on the reviewing committees of top-tier computer architecture, systems, and programming language conferences, including **MICRO, HPCA, ISCA, and ASPLOS**.
