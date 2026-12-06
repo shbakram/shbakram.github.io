@@ -4,29 +4,78 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ page.title }} · Computer Systems, ANU</title>
+<meta name="description" content="Shoaib Akram is a Senior Lecturer in the School of Computing at the Australian National University, working on memory and storage systems across hardware, operating systems and language runtimes.">
+<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14171c" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/elegant.css' | relative_url }}">
 </head>
 <body>
-<div class="wrap">
-<header class="top">
-  <nav>
-    <a href="#news">News</a><a href="#research">Research</a><a href="#students">Students</a><a href="#alumni">Alumni</a><a href="#teaching">Teaching</a><a href="#service">Service</a><a href="#publications">Publications</a><a href="#elsewhere">Beyond the Lab</a>
-  </nav>
-  <div class="hero">
-  <img class="mono" src="{{ '/assets/office.jpg' | relative_url }}" alt="Shoaib Akram">
-    <div>
-      <h1>{{ page.title }}</h1>
-      <p class="role">Senior Lecturer · School of Computing · Australian National University</p>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="#top">Shoaib Akram</a>
+    <nav aria-label="Sections">
+      <a href="#news">News</a><a href="#research">Research</a><a href="#students">Students</a><a href="#alumni">Alumni</a><a href="#teaching">Teaching</a><a href="#service">Service</a><a href="#publications">Publications</a><a href="#elsewhere">Beyond the Lab</a>
+    </nav>
   </div>
 </header>
-<main>
-{{ content }}
-</main>
-<footer>© Shoaib Akram · School of Computing, Australian National University, Canberra</footer>
+
+<div class="wrap" id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Computer Systems · ANU</p>
+      <h1>{{ page.title }}</h1>
+      <p class="role">Senior Lecturer, School of Computing<br>Australian National University</p>
+      <p class="contact"><a href="mailto:{{ site.email }}">{{ site.email }}</a><span>{{ site.addressline1 }}<br>{{ site.addressline2 }}</span></p>
+    </div>
+    <img class="portrait" src="{{ '/assets/office.jpg' | relative_url }}" alt="Portrait of Shoaib Akram" width="1231" height="1378">
+  </section>
+
+  <main id="main">
+{%- assign parts = content | split: '<h2' -%}
+    <section class="sec intro">
+      <h2 id="about">About</h2>
+{{ parts[0] }}
+    </section>
+{%- for part in parts offset:1 %}
+    <section class="sec">
+<h2{{ part }}
+    </section>
+{%- endfor %}
+  </main>
+
+  <footer>
+    <span>© Shoaib Akram</span>
+    <span>School of Computing, Australian National University, Canberra</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </div>
+
+<script>
+(function () {
+  // Mark the author's own name in publication author lines.
+  document.querySelectorAll('.pubs li').forEach(function (li) {
+    li.innerHTML = li.innerHTML.replace(/(Shoaib Akram|S\. Akram)(?![^<]*<\/strong>)/g, '<span class="me">$1</span>');
+  });
+  // Highlight the section in view in the top bar.
+  var links = {};
+  document.querySelectorAll('.bar nav a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var h = e.target.querySelector('h2[id]');
+      Object.values(links).forEach(function (l) { l.removeAttribute('aria-current'); });
+      if (h && links[h.id]) links[h.id].setAttribute('aria-current', 'true');
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  document.querySelectorAll('.sec').forEach(function (s) { io.observe(s); });
+  var bar = document.querySelector('.bar');
+  window.addEventListener('scroll', function () { bar.classList.toggle('lifted', window.scrollY > 8); }, { passive: true });
+})();
+</script>
 </body>
 </html>
