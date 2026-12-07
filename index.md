@@ -216,12 +216,12 @@ I teach courses related to computer systems, (micro)architecture, and systems pr
   [PDF pre-print](assets/papers/mplr-2025-smartsweep.pdf) · [PDF slides](assets/slides/smartsweep_mplr25_kolokasis.pdf)
 - *CAL 2025*\
   **Analyzing and Exploiting Memory Hierarchy Parallelism with MLP Stacks**\
-  A. Hasnat, W. Heirman, and S. Akram\
+  Adnant Hasnat, Wim Heirman, and Shoaib Akram\
   IEEE Computer Architecture Letters, 2025.\
   [PDF pre-print](assets/papers/mlpCAL2025.pdf)
 - *TACO 2025*\
   **SPIRIT: Scalable and Persistent In-Memory Indices for Real-Time Search**\
-  A. Hasnat and S. Akram\
+  Adnan Hasnat and Shoaib Akram\
   ACM Transactions on Architecture and Code Optimization (TACO), 2025.\
   [PDF pre-print](assets/papers/tacoSPIRITfinal2024.pdf) · [PDF slides](assets/slides/hipeac-2025-spirit.pdf)
 - *TOPLAS 2024*\
@@ -246,121 +246,121 @@ I teach courses related to computer systems, (micro)architecture, and systems pr
   [PDF version of paper](assets/papers/asplos23-teraheap.pdf) · [PDF slides](assets/slides/teraheap-asplos23-kolokasis.pdf)
 - *ISPASS 2022*\
   **Scale-Model Architectural Simulation**\
-  W. Liu, W. Heirman, S. Eyerman, S. Akram, and L. Eeckhout\
+  Wenjie Liu, Wim Heirman, Stijn Eyerman, Shoaib Akram, and Lieven Eeckhout\
   IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS), 2022.\
   [PDF version of paper](assets/papers/ispass-2022-ml-simulation.pdf)
 - *CAL 2021*\
   **Scale-Model Simulation**\
-  W. Liu, W. Heirman, S. Eyerman, S. Akram, and L. Eeckhout\
+  Wenjie Liu, Wim Heirman, Stijn Eyerman, Shoaib Akram, and Lieven Eeckhout\
   IEEE Computer Architecture Letters (CAL), 2021.\
   [PDF version of paper](assets/papers/cal-2021-ssim.pdf)
 - *ISMM 2021*\
   **Exploiting Intel Optane Persistent Memory for Full Text Search**\
-  S. Akram\
+  Shoaib Akram\
   ACM SIGPLAN International Symposium on Memory Management (ISMM), 2021.\
   [PDF version of paper](assets/papers/ismm-2021-search.pdf) · [PDF slides](assets/slides/ismm-2021-search.pdf)
 - *TACO 2021*\
   **Performance Evaluation of Intel Optane Memory for Managed Workloads**\
-  S. Akram\
+  Shoaib Akram\
   ACM Transactions on Architecture and Code Optimization (TACO), 2021.\
   [PDF version of paper](assets/papers/taco-2021-optane.pdf)
 - *TACO 2021*\
   **Reliability-Aware Garbage Collection for Hybrid DRAM-HBM Memories**\
-  W. Liu, S. Akram, and L. Eeckhout\
+  Wenjie Liu, Shoaib Akram, and Lieven Eeckhout\
   ACM Transactions on Architecture and Code Optimization (TACO), 2021.\
   [PDF version of paper](assets/papers/taco-riskrelief.pdf)
 - *MoreVMs 2019*\
   **To Expose, or Not to Expose, Hardware Heterogeneity to Runtimes!**\
-  S. Akram\
+  Shoaib Akram\
   Modern Language Runtimes, Ecosystems, and VMs (MoreVMs), held alongside &lt;programming&gt;, 2019.\
   [PDF version of paper](assets/papers/morevms19.pdf) · [PDF slides](assets/slides/morevms-2019.pdf)
 - *NVMW 2019*\
   **Kingsguard: Write-Rationing Garbage Collection for Hybrid Memories**\
-  S. Akram, J. Sartor, K. McKinley and L. Eeckhout\
+  Shoaib Akram, Jennifer Sartor, Kathryn McKinley and Lieven Eeckhout\
   Annual Non-Volatile Memories Workshop (NVMW), 2019.\
   [PDF version of paper](assets/papers/nvmw19.pdf) · [PDF slides](assets/slides/nvm-2019-kingsguard.pdf)
 - *ISPASS 2019*\
   **RPPM: Rapid Performance Prediction of Multithreaded Workloads on Multicore Processors**\
-  S. Pestel, S. Steen, S. Akram, and L. Eeckhout\
+  Sander De Pestel, Sam Van den Steen, Shoaib Akram, and Lieven Eeckhout\
   IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS), 2019.\
   [PDF version of paper](assets/papers/ispass2019-sander.pdf) · [PDF slides](assets/slides/ispass-RPPM.pdf)
 - *ISPASS 2019*\
   **Emulating and Evaluating Hybrid Memory for Managed Languages on NUMA Hardware**\
-  S. Akram, J. Sartor, K. McKinley and L. Eeckhout\
+  Shoaib Akram, Jennifer Sartor, Kathryn McKinley and Lieven Eeckhout\
   IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS), 2019.\
   [PDF version of paper](assets/papers/ispass2019-pcm.pdf) · [PDF slides](assets/slides/ispass-2019.pdf)
 - *SIGMETRICS 2019*\
   **Crystal Gazer: A Profile-Driven Garbage Collector to Manage Hybrid Memories**\
-  S. Akram, J. Sartor, K. McKinley and L. Eeckhout\
+  Shoaib Akram, Jennifer Sartor, Kathryn McKinley and Lieven Eeckhout\
   ACM International Conference on Measurement and Modeling of Computer Systems (SIGMETRICS), 2019.\
   [PDF version of paper](assets/papers/pomacs09-akramA.pdf) · [PDF slides](assets/slides/sigmetrics-final.pdf)
 - *CAL 2018*\
   **RPPM: Rapid Performance Prediction of Multithreaded Applications on Multicore Hardware**\
-  S. Pestel, S. Steen, S. Akram, and L. Eeckhout\
+  Sander De Pestel, Sam Van den Steen, Shoaib Akram, and Lieven Eeckhout\
   IEEE Computer Architecture Letters (CAL), 2018.\
   [PDF version of paper](assets/papers/cal2018-RPPM.pdf)
 - *PLDI 2018*\
   **Write-Rationing Garbage Collection for Hybrid Memories**\
-  S. Akram, J. Sartor, K. McKinley and L. Eeckhout\
+  Shoaib Akram, Jennifer Sartor, Kathryn McKinley and Lieven Eeckhout\
   ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2018.\
   [PDF version of paper](assets/papers/pldi-final.pdf) · [PDF slides](assets/slides/pldi-slides-2018.pdf)
 - *PASS 2018*\
   **Managing Hybrid Memories by Predicting Object Write Intensity**\
-  S. Akram, K. McKinley, J. Sartor, and L. Eeckhout\
+  Shoaib Akram, Kathryn McKinley, Jennifer Sartor, and Lieven Eeckhout\
   Programming Across the System Stack (PASS), held alongside &lt;programming&gt;, 2018.\
   [PDF version of paper](assets/papers/pass18.pdf) · [PDF slides](assets/slides/pass18-nice.pdf)
 - *TC 2017*\
   **DEP+BURST: Online DVFS Performance Prediction for Energy-Efficient Managed Language Execution**\
-  S. Akram, J. Sartor, and L. Eeckhout\
+  Shoaib Akram, Jennifer Sartor, and Lieven Eeckhout\
   IEEE Transactions on Computers (TC), 2017.\
   [PDF version of paper](assets/papers/TC17-dep.pdf)
 - *TACO 2016*\
   **Boosting the Priority of Garbage: Scheduling Collection on Heterogeneous Multicore Processors**\
-  S. Akram, J. Sartor, K. Van Craeynest, W. Heirman, and L. Eeckhout\
+  Shoaib Akram, Jennifer Sartor, Kenzo Van Craeynest, Wim Heirman, and Lieven Eeckhout\
   ACM Transactions on Architecture and Code Optimization (TACO), 2016.\
   [PDF version of paper](assets/papers/taco16-boosting.pdf) · [PDF slides](assets/slides/hipeac17-boosting.pdf)
 - *ISPASS 2016*\
   **DVFS Performance Prediction for Managed Multithreaded Applications**\
-  S. Akram, J. Sartor, and L. Eeckhout\
+  Shoaib Akram, Jennifer Sartor, and Lieven Eeckhout\
   IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS), 2016.\
   [PDF version of paper](assets/papers/ispass16-dep.pdf) · [PDF slides](assets/slides/ispass16-dep.pdf)
 - *PACT 2013*\
   **Fairness-aware Scheduling on Single-ISA Heterogeneous Multicores**\
-  K. Van Craeynest, S. Akram, W. Heirman, A. Jaleel, and L. Eeckhout\
+  Kenzo Van Craeynest, Shoaib Akram, Wim Heirman, Aamer Jaleel, and Lieven Eeckhout\
   International Conference on Parallel Architectures and Compilation Techniques (PACT), 2013.\
   [PDF version of paper](assets/papers/pact13-fairness.pdf) · [PDF slides](assets/slides/pact2013-fairness.pdf)
 - *MASCOTS 2012*\
   **Understanding Scalability and Performance Requirements of I/O-intensive Applications on Future Multicore Servers**\
-  S. Akram, M. Marazakis, and A. Bilas\
+  Shoaib Akram, Manolis Marazakis, and Angelos Bilas\
   IEEE International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems (MASCOTS), 2012.\
   [PDF version of paper](assets/papers/cpio-mascots12.pdf) · [PDF slides](assets/slides/cpio-mascots12.pdf)
 - *CAOS 2012*\
   **NUMA Implications for Storage I/O Throughput in Modern Servers**\
-  S. Akram, M. Marazakis, and A. Bilas\
+  Shoaib Akram, Manolis Marazakis, and Angelos Bilas\
   Computer Architecture and Operating System Co-design (CAOS), held alongside HiPEAC, 2012.\
   [PDF version of paper](assets/papers/akram-caos12.pdf)
 - *DEBS 2012*\
   **Understanding and Improving the Cost of Scaling Distributed Event Processing**\
-  S. Akram, M. Marazakis, and A. Bilas\
+  Shoaib Akram, Manolis Marazakis, and Angelos Bilas\
   ACM International Conference on Distributed Event-Based Systems (DEBS), 2012.\
   [PDF version of paper](assets/papers/cpio-mascots12.pdf) · [PDF slides](assets/slides/debs12-akram.pdf)
 - *CAOS 2011*\
   **A Sleep-based Communication Mechanism to Save Processor Utilization in Distributed Streaming Systems**\
-  S. Akram and A. Bilas\
+  Shoaib Akram and Angelos Bilas\
   Computer Architecture and Operating System Co-design (CAOS), held alongside HiPEAC, 2011.\
   [PDF version of paper](assets/papers/caos11-final.pdf)
 - *IJRC 2010*\
   **A Workload-adaptive and Reconfigurable Bus Architecture for Multicore Processors**\
-  S. Akram, A. Papakonstantinou, R. Kumar, D. Chen\
+  Shoaib Akram, Alexandros Papakonstantinou, Rakesh Kumar, Deming Chen\
   International Journal of Reconfigurable Computing (IJRC), 2010.
 - *SASP 2009*\
   **Workload Adaptive Shared Memory Multicore Processors with Reconfigurable Interconnects**\
-  S. Akram, R. Kumar, D. Chen\
+  Shoaib Akram, Rakesh Kumar, Deming Chen\
   IEEE Symposium on Application Specific Processors (SASP), 2009.\
   [PDF version of paper](assets/papers/sasp-2009-interconnects.pdf)
 - *ASPDAC 2008*\
   **VEBoC: Variation and Error-Aware Design for Billions of Devices on a Chip**\
-  S. Akram, S. Cromar, G. Lucas, A. Papakonstantinou, and D. Chen\
+  Shoaib Akram, Scott Cromar, Gregory Lucas, Alexandros Papakonstantinou, and Deming Chen\
   IEEE/ACM Asia and South Pacific Design Automation Conference (ASPDAC), 2008.\
   [PDF version of paper](assets/papers/akram-aspdac08.pdf)
 {: .pubs}
