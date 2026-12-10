@@ -56,7 +56,7 @@ I welcome ANU students looking for honors projects. My projects require knowledg
 
 ### Ph.D. Student Openings
 
-We have openings for Ph.D. students in the VICS research group. Our ongoing research requires good system-building skills. Our current students are not afraid to customize industrial-strength software, such as Apache Spark and Lucene, OpenJDK, and the Linux OS.
+We have openings for Ph.D. students in the VICS research group. Our ongoing research requires good system-building skills. Our current students are not afraid to customize industrial-strength software, such as Apache Spark and Lucene, OpenJDK, and the Linux OS. I am also looking for students with a background in computer architecture.
 
 ## Ph.D. Students {#students}
 
