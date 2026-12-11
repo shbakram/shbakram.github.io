@@ -9,26 +9,30 @@ permalink: /slides/
 Lecture slides for courses I have designed and taught at the Australian National University.
 {: .bio}
 
+**Credits:** Onur Mutlu (ETH Zurich) and Eric Rotenberg (North Carolina State University)
+
 ### Computer Architecture (COMP2300/ENGN2219)
 
-- **Lecture 1: Introduction and Binary Number System**\
+- **Set 1: Introduction and Binary Number System**\
   [PDF slides](/assets/slides/comp2300/set1.pdf)
-- **Lecture 2: Combinational Circuits**\
+- **Set 2: Combinational Circuits**\
   [PDF slides](/assets/slides/comp2300/set2.pdf)
-- **Lecture 3: Sequential Circuits, Memory Technologies, and Finite State Machines**\
+- **Set 3: Sequential Circuits, Memory Technologies, and Finite State Machines**\
   [PDF slides](/assets/slides/comp2300/set3.pdf)
-- **Lecture 4: Von Neumann Model, Instruction Set Architecture, Assembly, and Single-Cycle CPU**\
+- **Set 4: Von Neumann Model, Instruction Set Architecture, Assembly, and Single-Cycle CPU**\
   [PDF slides](/assets/slides/comp2300/set4.pdf)
-- **Lecture 5: Multi-Cycle CPU**\
+- **Set 5: Multi-Cycle CPU**\
   [PDF slides](/assets/slides/comp2300/set5.pdf)
-- **Lecture 6: Functions, Runtimes, I/O, Power and Energy**\
+- **Set 6: Functions, Runtimes, I/O, Power and Energy**\
   [PDF slides](/assets/slides/comp2300/set6.pdf)
-- **Lecture 7: Microbit Essentials and Caches**\
+- **Set 7: Microbit Essentials and Caches**\
   [PDF slides](/assets/slides/comp2300/set7.pdf)
-- **Lecture 8: Pipelining and branch prediction**\
+- **Set 8: Pipelining and branch prediction**\
   [PDF slides](/assets/slides/comp2300/set8.pdf)
-- **Lecture 9: Instruction Level Parallelism and Out-of-Order CPU**\
+- **Set 9: Instruction Level Parallelism and Out-of-Order CPU**\
   [PDF slides](/assets/slides/comp2300/set9.pdf)
+- **Set 10: Revision**\
+  [PDF slides](/assets/slides/comp2300/revision.pdf)
 {: .people}
 
 ### Computer Microarchitecture (COMP3710)

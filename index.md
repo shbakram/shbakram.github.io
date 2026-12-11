@@ -43,13 +43,11 @@ Profile & Resources
 
 ### Current research
 
-My current research centers on the evaluation and optimization of the emerging memory and storage hierarchy. My special focus is on memory capacity expansion for native and managed workloads. I investigate cooperative hardware/software approaches to optimize the memory/storage hierarchy. On the hardware side, our focus is on emerging non-volatile memory, processing-in-memory, and computational storage devices. On the application software side, we target graph and machine learning analytics, real-time search, and bioinformatics.
+My research focuses on evaluating and optimising the emerging memory and storage hierarchy, with a particular emphasis on memory capacity expansion for native and managed-runtime workloads. Many of my projects take a cooperative hardware/software approach. My broader interests include computer architecture and performance analysis and evaluation.
 
 ### Research infrastructure
 
 Thanks to generous support from the ANU start-up funding, I have built an in-house research infrastructure for evaluating emerging non-volatile memories. Our infrastructure includes terabytes of Intel Optane persistent memory and state-of-the-art solid-state drives. [Infrastructure guide for students](assets/slides/infrastructure-guide.pdf)
-
-On the software side, our current focus is on several open-source and in-house frameworks, including OpenJDK, [Apache Spark](https://spark.apache.org/), [Lucene](https://lucene.apache.org/), and [Giraph](https://giraph.apache.org/), [HICOPS](https://hicops.github.io/) for proteomics, and an in-house NVM/NVMe port of the Psearchy (MIT) search engine, and Twitter's [Segcache](https://github.com/twitter/pelikan).
 
 ### Honours Projects
 
