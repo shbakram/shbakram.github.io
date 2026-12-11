@@ -63,11 +63,16 @@ We have openings for Ph.D. students in the VICS research group. Our ongoing rese
   *Ph.D. student, 2024 –*\
   Research Topic: Storage Engines for Managed Data-Intensive Frameworks
 - **[Iacovos Kolokasis](https://www.csd.uoc.gr/~kolokasis/)**\
-  *Ph.D. co-advisor with [Angelos Bilas](http://users.ics.forth.gr/~bilas/), University of Crete, 2020 –*\
+  *Ph.D. co-advisor with [Angelos Bilas](http://users.ics.forth.gr/~bilas/), University of Crete, 2020 – 2027\
   Thesis Topic: Efficient Storage-Aware Heap Management for the Java Virtual Machine\
   `Data+AI Summit 2021` [Presentation](https://www.youtube.com/watch?v=O1PzEmUJ-X0&ab_channel=Databricks) · [PDF slides](assets/slides/kolokasis_spark_summit_final.pdf)\
   `PhD Workshop at Microsoft Research Cambridge` [Poster](assets/microsoft-poster.pdf)\
-  `Meta PhD Fellow, 2022` [Bio](https://research.facebook.com/fellows/kolokasis-iacovos-g/)
+  `Meta PhD Fellow, 2022` [Bio](https://research.facebook.com/fellows/kolokasis-iacovos-g/)\
+  `ASPLOS 2023` [YouTube Talk](https://www.youtube.com/watch?v=2fSqvkNk07M)\
+  `PLDI 2026` [YouTube Talk](https://www.youtube.com/watch?v=GX6PElcL3Do&t=313s)
+- **Rehan Qasim**\
+  *Ph.D. student, 2027 –*\
+  Research Topic: TBD
 {: .people}
 
 ## VICS Alumni {#alumni}
