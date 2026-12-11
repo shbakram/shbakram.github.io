@@ -1,5 +1,12 @@
 _site
 .sass-cache
 .jekyll-metadata
+.bundle
+vendor/
 node_modules
 Gemfile.lock
+texput.log
+cv/CV.aux
+cv/CV.log
+cv/CV.out
+cv/texput.log
