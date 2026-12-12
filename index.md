@@ -104,8 +104,10 @@ We have openings for Ph.D. students in the VICS research group. Our ongoing rese
   [PDF version of thesis](assets/papers/honors-thesis-kshama.pdf)
 - **Yuki Misumi**\
   *MS Student, Project, 2024*\
+  Research Topic: Performance Analysis of Jave File I/O Methods\
   [PDF version of report](assets/papers/report-misumi.pdf)
 - **Itay Yarom**\
+  Research Topic: Optimizing Unsorted KV Stores for Small Items\
   *Bachelor of Advanced Computing, Project, 2024*\
   [PDF version of report](assets/papers/report-yarom.pdf)
 - **Anson Thai**\
