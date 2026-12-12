@@ -164,7 +164,9 @@ We have openings for Ph.D. students in the VICS research group. Our ongoing rese
 
 ## Teaching {#teaching}
 
-I teach courses related to computer systems, (micro)architecture, and systems programming. I designed a number of courses from scratch. The computer microarchitecture course is an advanced (graduate level) course. COMP2310 is ANU's systems programming course. COMP2300 and ENGN2219 are our introductory computer systems courses. Lecture slides for COMP2300/ENGN2219 and COMP3710 are available on the [Teaching Slides](slides/) page.
+I teach courses related to computer systems, (micro)architecture, and systems programming. I designed a number of courses from scratch. The computer microarchitecture course is an advanced (graduate level) course. COMP2310 is ANU's systems programming course. COMP2300 and ENGN2219 are our introductory computer systems courses. 
+
+Lecture slides for COMP2300/ENGN2219 and COMP3710 are available on the [Teaching Slides](slides/) page.
 
 - **Semester 1, 2027** · [Parallel Computer Architecture (COMP4045)](https://programsandcourses.anu.edu.au/course/comp4045)
 - **Semester 1, 2023–2026** · [Computer Architecture (COMP2300/ENGN2219)](https://cs.anu.edu.au/courses/comp2300/)
