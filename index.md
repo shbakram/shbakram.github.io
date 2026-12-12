@@ -15,7 +15,12 @@ I am interested in **computer systems** in general and **memory and storage syst
 I lead the **V**ertically **I**ntegrated **C**omputer **S**ystems (**VICS**) research group. 
 {: .bio}
 
-I serve on the reviewing committees of top-tier computer architecture, systems, and programming language conferences, including **MICRO, HPCA, ISCA, and ASPLOS**.
+I regularly serve on the reviewing committees of computer architecture and systems conferences, especially: 
+- IEEE/ACM International Symposium on Microarchitecture (MICRO)
+- IEEE International Symposium on High-Performance Computer Architecture (HPCA)
+- International Symposium on Computer Architecture (ISCA)
+- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+
 {: .bio}
 
 Profile & Resources
