@@ -61,7 +61,7 @@ We have openings for Ph.D. students in the VICS research group. Our ongoing rese
 
 - **Jackson Kilrain-Mottram**\
   *Ph.D. student, 2024 –*\
-  Research Topic: Storage Engines for Managed Data-Intensive Frameworks
+  Thesis Topic: Effective Operation Scheduling for Distributed Storage Systems
 - **[Iacovos Kolokasis](https://www.csd.uoc.gr/~kolokasis/)**\
   *Ph.D. co-advisor with [Angelos Bilas](http://users.ics.forth.gr/~bilas/), University of Crete, 2020 – 2027\
   Thesis Topic: Efficient Storage-Aware Heap Management for the Java Virtual Machine\
