@@ -33,6 +33,7 @@ Profile & Resources
 
 ## News {#news}
 
+- Serving on the Program committee for International Symposium on Computer Architecture (ISCA), 2027.
 - Giving a talk on heap resizing at [SAPLING 2026](https://comp.anu.edu.au/sapling/2026/index.html) to be held at ANU. 
 - Check out our [PLDI 2026 paper](https://dl.acm.org/doi/10.1145/3808247) on heap resizing for I/O-intensive applications running on top of the JVM.
 - I am the poster co-chair for [ASPLOS 2027](https://www.asplos-conference.org/asplos2027/committee/#organizing-committee).
@@ -190,16 +191,16 @@ I teach courses related to computer systems, (micro)architecture, and systems pr
   Member, Program Committee: 2023, 2025, 2026\
   Member, External Review Committee: 2020
 - **HPCA** · International Symposium on High-Performance Computer Architecture\
-  Member, Program Committee: 2023, 2025\
+  Member, Program Committee: 2023, 2025, 2027\
   Member, External Review Committee: 2021
 - **MICRO** · International Symposium on Microarchitecture\
-  Member, Program Committee: 2022, 2023, 2025\
+  Member, Program Committee: 2022, 2023, 2025, 2026\
   Member, External Review Committee: 2021, 2024
 - **ISPASS** · International Symposium on Performance Analysis of Systems and Software\
   Member, Program Committee: 2022
 - **ISCA** · International Symposium on Computer Architecture\
   Member, External Review Committee: 2020, 2021, 2022\
-  Member, Program Committee: 2024
+  Member, Program Committee: 2024, 2027
 - **ISMM** · International Symposium on Memory Management\
   Member, Program Committee: 2019, 2021, 2022, 2023, 2024
 - **OOPSLA** · Object-Oriented Programming, Systems, Languages & Applications\
