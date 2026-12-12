@@ -33,8 +33,8 @@ Profile & Resources
 
 ## News {#news}
 
-- I am serving on the Program committee for International Symposium on High-Performance Parallel and Distributed Computing (HPDC), 2027.
-- I am serving on the Program committee for International Symposium on Computer Architecture (ISCA), 2027.
+- I am serving on the Program committee for **International Symposium on High-Performance Parallel and Distributed Computing (HPDC)**, 2027.
+- I am serving on the Program committee for **International Symposium on Computer Architecture (ISCA)**, 2027.
 - Giving a talk on heap resizing at [SAPLING 2026](https://comp.anu.edu.au/sapling/2026/index.html) to be held at ANU. 
 - Check out our [PLDI 2026 paper](https://dl.acm.org/doi/10.1145/3808247) on heap resizing for I/O-intensive applications running on top of the JVM.
 - I am the poster co-chair for [ASPLOS 2027](https://www.asplos-conference.org/asplos2027/committee/#organizing-committee).
@@ -104,7 +104,7 @@ We have openings for Ph.D. students in the VICS research group. Our ongoing rese
   [PDF version of thesis](assets/papers/honors-thesis-kshama.pdf)
 - **Yuki Misumi**\
   *MS Student, Project, 2024*\
-  Research Topic: Performance Analysis of Jave File I/O Methods\
+  Research Topic: Performance Analysis of Java File I/O Methods\
   [PDF version of report](assets/papers/report-misumi.pdf)
 - **Itay Yarom**\
   Research Topic: Optimizing Unsorted KV Stores for Small Items\
