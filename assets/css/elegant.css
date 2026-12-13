@@ -51,7 +51,7 @@ h1{font:600 clamp(44px,7.4vw,76px)/.98 var(--serif);letter-spacing:-.025em;margi
 .contact{display:grid;gap:8px;margin:28px 0 0;font:400 13.5px/1.6 var(--sans);color:var(--muted);font-variant-numeric:lining-nums}
 .contact a{font-weight:500}
 .portrait{width:clamp(150px,19vw,200px);height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;
-  filter:grayscale(1) contrast(1.06) brightness(1.02);border-radius:2px;
+  filter:saturate(.88) contrast(1.02) brightness(1.01);border-radius:2px;
   box-shadow:0 0 0 1px var(--rule-strong),0 18px 40px -24px rgba(0,0,0,.35)}
 
 /* Sections: label column + content column */
