@@ -16,10 +16,10 @@ I lead the **V**ertically **I**ntegrated **C**omputer **S**ystems (**VICS**) res
 {: .bio}
 
 I regularly serve on the reviewing committees of top-tier computer architecture and systems conferences, especially: 
-- IEEE/ACM International Symposium on Microarchitecture (MICRO)
-- IEEE International Symposium on High-Performance Computer Architecture (HPCA)
-- International Symposium on Computer Architecture (ISCA)
-- International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)
+- IEEE/ACM International Symposium on Microarchitecture (**MICRO**)
+- IEEE International Symposium on High-Performance Computer Architecture (**HPCA**)
+- International Symposium on Computer Architecture (**ISCA**)
+- International Conference on Architectural Support for Programming Languages and Operating Systems (**ASPLOS**)
 
 {: .bio}
 
@@ -38,8 +38,8 @@ Profile & Resources
 
 ## News {#news}
 
-- I am serving on the Program committee for **International Symposium on High-Performance Parallel and Distributed Computing (HPDC)**, 2027.
-- I am serving on the Program committee for **International Symposium on Computer Architecture (ISCA)**, 2027.
+- I am serving on the Program committee for [International Symposium on High-Performance Parallel and Distributed Computing (HPDC)](https://hpdc.sci.utah.edu/2027/), 2027.
+- I am serving on the Program committee for [International Symposium on Computer Architecture (ISCA)](https://iscaconf.org/isca2027/), 2027.
 - Giving a talk on heap resizing at [SAPLING 2026](https://comp.anu.edu.au/sapling/2026/index.html) to be held at ANU. 
 - Check out our [PLDI 2026 paper](https://dl.acm.org/doi/10.1145/3808247) on heap resizing for I/O-intensive applications running on top of the JVM.
 - I am the poster co-chair for [ASPLOS 2027](https://www.asplos-conference.org/asplos2027/committee/#organizing-committee).
