@@ -30,10 +30,11 @@
 % ---- Layout and colours ----------------------------------------------
 \usepackage[a4paper, margin=2cm]{geometry}
 \usepackage[dvipsnames]{xcolor}
-\definecolor{accent}{HTML}{1F4E79}    % headings, links
-\definecolor{muted}{HTML}{5F6B7A}     % dates, secondary text
-\definecolor{rule}{HTML}{C9D1DB}      % section rules
-\definecolor{highlight}{HTML}{A23B2A} % awards
+\definecolor{accent}{HTML}{4B2142}    %% headings, links
+\definecolor{muted}{HTML}{59636E}     %% dates, secondary text
+\definecolor{rule}{HTML}{D8C7D2}      %% section rules
+\definecolor{highlight}{HTML}{A65A00} %% selective awards/accolades
+\definecolor{body}{HTML}{25242A}      %% softer than pure black
 
 \usepackage{enumitem}
 \usepackage{titlesec}
@@ -52,18 +53,18 @@
 
 % ---- Section headings ------------------------------------------------
 \titleformat{\section}
-  {\sffamily\large\bfseries\color{accent}}{}{0pt}{}
-  [\vspace{0.3ex}{\color{rule}\titlerule[0.8pt]}]
+  {\sffamily\Large\bfseries\color{accent}}{}{0pt}{}
+  [\vspace{0.35ex}\noindent{\color{accent}\rule{1.5cm}{1.15pt}}{\color{rule}\leaders\hrule height 0.65pt\hfill\kern0pt}\hspace{0.08cm}{\color{highlight}\rule{0.10cm}{1.15pt}}]
 \titlespacing*{\section}{0pt}{3ex}{1.2ex}
 % Start a new page instead of leaving a heading stranded at the bottom.
 \let\plainsection\section
-\renewcommand{\section}{\needspace{5\baselineskip}\plainsection}
+\renewcommand{\section}{\needspace{2\baselineskip}\plainsection}
 
 % Subheadings: small letter-spaced capitals in the accent colour, so they
 % stand apart from the bold names in the entries below them.
 \newcommand{\subheadfmt}[1]{\textls[90]{\MakeUppercase{#1}}}
 \titleformat{\subsection}
-  {\sffamily\footnotesize\bfseries\color{accent}}{}{0pt}{\subheadfmt}
+  {\sffamily\small\bfseries\color{accent}}{}{0pt}{\subheadfmt}
 \titlespacing*{\subsection}{0pt}{1.8ex}{0.6ex}
 
 % ---- Style macros (edit these to restyle everything) -----------------
@@ -73,7 +74,7 @@
 
 % \entry{Title}{detail}{date}
 \newcommand{\entry}[3]{%
-  \item \textbf{#1}{\color{muted}, #2}\hfill\datefmt{#3}}
+  \item {\sffamily\bfseries\color{body}#1}{\color{muted}, #2}\hfill\datefmt{#3}}
 \newcommand{\detail}[1]{\\{\small #1}}
 \newcommand{\award}[1]{\\{\small\color{highlight}$\longrightarrow$\ \textbf{\emph{#1}}}}
 
@@ -104,11 +105,11 @@
   {\end{enumerate}}
 
 % =====================================================================
-\begin{document}
+\begin{document}\color{body}
 
 % ---- Header ----------------------------------------------------------
 \begin{center}
-  {\sffamily\bfseries\fontsize{26}{30}\selectfont Shoaib Akram}\\[6pt]
+  {\sffamily\bfseries\color{accent}\fontsize{28}{32}\selectfont Shoaib Akram}\\[6pt]
   {\sffamily\color{muted} School of Computing \,·\, Australian National University}\\[4pt]
   {\small
    \href{mailto:Shoaib.Akram@anu.edu.au}{Shoaib.Akram@anu.edu.au}
@@ -394,6 +395,7 @@ methodology for quantifying the efficiency of datacentric infrastructures.
     \award{High Distinction}
 \end{entries}
 
+\newpage
 \subsection*{Bachelor's and Master's Project Students}
 {\small\color{muted} All at ANU unless noted.}
 \begin{entries}[itemsep=0.5\itemgap]
