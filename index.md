@@ -28,7 +28,6 @@ Profile & Resources
 - [Curriculum vitae](cv/CV.pdf)
 - [Google Scholar](https://scholar.google.com/citations?user=vwB9Q54AAAAJ&hl=en)
 - [PhD Dissertation](assets/papers/phd-thesis.pdf)
-- [Teaching Feedback](assets/Teaching_Feedback_Evaluation.pdf)
 - [Teaching Slides](slides/)
 {: .links}
 
