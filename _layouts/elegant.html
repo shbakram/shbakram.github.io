@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ page.title }} · Computer Systems, ANU</title>
 <meta name="description" content="Shoaib Akram is a Senior Lecturer in the School of Computing at the Australian National University, working on memory and storage systems across hardware, operating systems and language runtimes.">
-<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#14171c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fafaf8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/elegant.css' | relative_url }}">
@@ -18,20 +17,40 @@
   <div class="wrap bar-in">
     <a class="mark" href="#top">Shoaib Akram</a>
     <nav aria-label="Sections">
-      <a href="#news">News</a><a href="#research">Research</a><a href="#students">Students</a><a href="#alumni">Alumni</a><a href="#teaching">Teaching</a><a href="#service">Service</a><a href="#publications">Publications</a><a href="#elsewhere">Beyond the Lab</a>
+      <a href="{{ '/#news' | relative_url }}">News</a>
+      <a href="{{ '/#research' | relative_url }}">Research</a>
+      <a href="{{ '/#students' | relative_url }}">Students</a>
+      <a href="{{ '/#alumni' | relative_url }}">Alumni</a>
+      <a href="{{ '/#teaching' | relative_url }}">Teaching</a>
+      <a href="{{ '/#service' | relative_url }}">Service</a>
+      <a href="{{ '/#publications' | relative_url }}">Publications</a>
+      <a href="{{ '/#elsewhere' | relative_url }}">Beyond the Lab</a>
     </nav>
   </div>
 </header>
 
 <div class="wrap" id="top">
   <section class="hero">
-    <div class="hero-text">
-      <p class="eyebrow">Computer Systems · ANU</p>
-      <h1>{{ page.title }}</h1>
-      <p class="role">Senior Lecturer, School of Computing<br>Australian National University</p>
-      <p class="contact"><a href="mailto:{{ site.email }}">{{ site.email }}</a><span>{{ site.addressline1 }}<br>{{ site.addressline2 }}</span></p>
-    </div>
     <img class="portrait" src="{{ '/assets/office.jpg' | relative_url }}" alt="Portrait of Shoaib Akram" width="1231" height="1378">
+
+    <div class="hero-text">
+      <div class="identity-block">
+        <h1>{{ page.title }}</h1>
+        <p class="role">Senior Lecturer</p>
+        <p class="affiliation">School of Computing<br>Australian National University</p>
+        <div class="hero-contact">
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+          <span>{{ site.addressline1 }}<br>{{ site.addressline2 }}</span>
+          <a href="https://scholar.google.com/citations?user=vwB9Q54AAAAJ&hl=en">Google Scholar</a>
+          <a href="{{ '/cv/CV.pdf' | relative_url }}">Curriculum vitae</a>
+        </div>
+      </div>
+    </div>
+
+    <figure class="vics-hero">
+      <img src="{{ '/assets/images/vics-echidna.png' | relative_url }}" alt="VICS echidna mascot showing Applications, Runtime, OS, and Hardware layers">
+      <figcaption><strong>VICS</strong> — Vertically Integrated Computer Systems</figcaption>
+    </figure>
   </section>
 
   <main id="main">
@@ -56,25 +75,40 @@
 
 <script>
 (function () {
-  // Mark the author's own name in publication author lines.
   document.querySelectorAll('.pubs li').forEach(function (li) {
     li.innerHTML = li.innerHTML.replace(/(Shoaib Akram|S\. Akram)(?![^<]*<\/strong>)/g, '<span class="me">$1</span>');
   });
-  // Highlight the section in view in the top bar.
+
   var links = {};
-  document.querySelectorAll('.bar nav a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-  if (!('IntersectionObserver' in window)) return;
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (!e.isIntersecting) return;
-      var h = e.target.querySelector('h2[id]');
-      Object.values(links).forEach(function (l) { l.removeAttribute('aria-current'); });
-      if (h && links[h.id]) links[h.id].setAttribute('aria-current', 'true');
-    });
-  }, { rootMargin: '-40% 0px -55% 0px' });
-  document.querySelectorAll('.sec').forEach(function (s) { io.observe(s); });
+  document.querySelectorAll('.bar nav a').forEach(function (a) {
+    var href = a.getAttribute('href') || '';
+    var hash = href.indexOf('#') >= 0 ? href.split('#')[1] : '';
+    if (hash) links[hash] = a;
+  });
+
+  function clearCurrent() {
+    document.querySelectorAll('.bar nav a').forEach(function (a) { a.removeAttribute('aria-current'); });
+  }
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var h = e.target.querySelector('h2[id]');
+        clearCurrent();
+        if (h && links[h.id]) links[h.id].setAttribute('aria-current', 'true');
+      });
+    }, { rootMargin: '-38% 0px -55% 0px' });
+    document.querySelectorAll('.sec').forEach(function (s) { io.observe(s); });
+  }
+
   var bar = document.querySelector('.bar');
-  window.addEventListener('scroll', function () { bar.classList.toggle('lifted', window.scrollY > 8); }, { passive: true });
+  window.addEventListener('scroll', function () {
+    bar.classList.toggle('lifted', window.scrollY > 8);
+    if (window.scrollY < 240) {
+      clearCurrent();
+    }
+  }, { passive: true });
 })();
 </script>
 </body>

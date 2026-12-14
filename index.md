@@ -1,5 +1,5 @@
 ---
-layout: elegant
+layout: vics
 title: Shoaib Akram
 ---
 
@@ -52,17 +52,47 @@ Profile & Resources
 
 My research focuses on evaluating and optimising the emerging memory and storage hierarchy, with a particular emphasis on memory capacity expansion for native and managed-runtime workloads. Many of my projects take a cooperative hardware/software approach. My broader interests include computer architecture and performance analysis and evaluation.
 
+### Research highlights
+
+<div class="table-scroll">
+<table class="highlights">
+  <thead><tr><th scope="col">Venue</th><th scope="col">Paper</th><th scope="col">Highlight</th></tr></thead>
+  <tbody>
+    <tr><td>PLDI 2026</td><td><a href="assets/papers/pldi26-final.pdf">FlexHeap: Dynamic I/O-Aware Heap Resizing for Managed Applications</a></td><td>Resizes the JVM heap at run time, trading memory between the heap and the I/O cache for data-intensive applications.</td></tr>
+    <tr><td>ASPLOS 2023</td><td><a href="assets/papers/asplos23-teraheap.pdf">TeraHeap: Reducing Memory Pressure in Managed Big Data Frameworks</a></td><td>Extends the managed heap onto fast storage to relieve DRAM pressure in frameworks such as Spark.</td></tr>
+    <tr><td>TACO 2025</td><td><a href="assets/papers/tacoSPIRITfinal2024.pdf">SPIRIT: Scalable and Persistent In-Memory Indices for Real-Time Search</a></td><td>Builds scalable, persistent in-memory indices for real-time search.</td></tr>
+    <tr><td>TACO 2021</td><td><a href="assets/papers/taco-2021-optane.pdf">Performance Evaluation of Intel Optane Memory for Managed Workloads</a></td><td>Evaluates Intel Optane persistent memory as main memory for managed workloads.</td></tr>
+    <tr><td>SIGMETRICS 2019</td><td><a href="assets/papers/pomacs09-akramA.pdf">Crystal Gazer: A Profile-Driven Garbage Collector to Manage Hybrid Memories</a></td><td>Uses profile-guided object placement to reduce writes to non-volatile memory.</td></tr>
+    <tr><td>PLDI 2018</td><td><a href="assets/papers/pldi-final.pdf">Write-Rationing Garbage Collection for Hybrid Memories</a></td><td>Exploits the garbage collector to reduce writes to non-volatile memory.</td></tr>
+    <tr><td>PACT 2013</td><td><a href="assets/papers/pact13-fairness.pdf">Fairness-aware Scheduling on Single-ISA Heterogeneous Multicores</a></td><td>Improves fairness and performance on heterogeneous multicore processors.</td></tr>
+  </tbody>
+</table>
+</div>
+
 ### Research infrastructure
 
-Thanks to generous support from the ANU start-up funding, I have built an in-house research infrastructure for evaluating emerging non-volatile memories. Our infrastructure includes terabytes of Intel Optane persistent memory and state-of-the-art solid-state drives. [Infrastructure guide for students](assets/slides/infrastructure-guide.pdf)
+<div class="infra" markdown="1">
+Thanks to generous support from ANU start-up funding, I have built an in-house research infrastructure for evaluating emerging non-volatile memories. It includes terabytes of Intel Optane persistent memory and state-of-the-art solid-state drives.
 
-### Honours Projects
+<a class="btn" href="assets/slides/infrastructure-guide.pdf">Infrastructure guide <span aria-hidden="true">→</span></a>
+</div>
 
-I welcome ANU students looking for honors projects. My projects require knowledge of algorithms and good programming skills (one of C, C++, Java, Python, Rust). My students build prototypes either from scratch or from hacking existing production software. Our current focus is on the memory and storage hierarchy. If you did well in COMP1110 and COMP2300 (ENGN2219, 2022 onward), I encourage you to contact me. The students who finish honors with me have a passion for computer systems and learn new skills (especially OS and storage hardware) along the way.
+<div class="join" markdown="1">
+<div markdown="1">
+### Honours projects
 
-### Ph.D. Student Openings
+I welcome ANU students looking for Honours projects. My projects need a good grasp of algorithms and strong programming skills in one of C, C++, Java, Python or Rust. My students build prototypes, either from scratch or by modifying production software, with a current focus on the memory and storage hierarchy.
 
-We have openings for Ph.D. students in the VICS research group. Our ongoing research requires good system-building skills. Our current students are not afraid to customize industrial-strength software, such as Apache Spark and Lucene, OpenJDK, and the Linux OS. I am also looking for students with a background in computer architecture.
+If you did well in COMP1110 and COMP2300 (ENGN2219 from 2022 onward), I encourage you to get in touch. Students who finish Honours with me share a passion for computer systems and pick up new skills along the way, especially in operating systems and storage hardware.
+</div>
+<div markdown="1">
+### Ph.D. student openings
+
+We have openings for Ph.D. students in the VICS research group. Our research calls for strong system-building skills: our students regularly customise industrial-strength software such as Apache Spark, Lucene, OpenJDK and the Linux kernel.
+
+I am also looking for students with a background in computer architecture.
+</div>
+</div>
 
 ## Ph.D. Students {#students}
 

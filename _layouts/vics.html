@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ page.title }} · Computer Systems, ANU</title>
+<meta name="description" content="Shoaib Akram is a Senior Lecturer in the School of Computing at the Australian National University, working on memory and storage systems across hardware, operating systems and language runtimes.">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16151a" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/vics.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="#top">{{ page.title }}</a>
+    <nav aria-label="Sections">
+      <a href="#top" aria-current="true">Home</a>
+      <a href="#news">News</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#students">People</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#elsewhere">Beyond the Lab</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap" id="top">
+  <section class="hero" aria-label="Introduction">
+    <img class="portrait" src="{{ '/assets/office.jpg' | relative_url }}" alt="Portrait of Shoaib Akram" width="1231" height="1378">
+
+    <div class="hero-text">
+      <h1>{{ page.title }}</h1>
+      <p class="role">Senior Lecturer</p>
+      <p class="affil">School of Computing<br>The Australian National University</p>
+      <ul class="contact">
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="1.5"/><path d="M2.5 5 10 11l7.5-6" fill="none" stroke="var(--bg)" stroke-width="1.6"/></svg><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5a6 6 0 0 0-6 6c0 4.4 6 11 6 11s6-6.6 6-11a6 6 0 0 0-6-6Z"/><circle cx="10" cy="7.5" r="2.2" fill="var(--bg)"/></svg><span>Canberra, Australia</span></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true" class="line"><path d="M11 3h6v6M17 3l-8 8M14 12v4.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5H8"/></svg><a href="https://scholar.google.com/citations?user=vwB9Q54AAAAJ&amp;hl=en">Google Scholar</a></li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true" class="line"><path d="M5 2h7l4 4v12H5z"/><path d="M12 2v4h4M8 10h5M8 13h5"/></svg><a href="{{ '/cv/CV.pdf' | relative_url }}">Curriculum vitae</a></li>
+      </ul>
+    </div>
+
+    <figure class="mascot">
+      <a href="#students" aria-label="The VICS research group">{% include vics-echidna.svg %}</a>
+      <figcaption><a href="#students"><b>VICS</b></a> <span>— Vertically Integrated Computer Systems</span></figcaption>
+    </figure>
+  </section>
+
+  <main id="main">
+{%- assign parts = content | split: '<h2' -%}
+    <section class="sec intro">
+      <h2 id="about">About</h2>
+{{ parts[0] }}
+    </section>
+{%- for part in parts offset:1 %}
+    <section class="sec">
+<h2{{ part }}
+    </section>
+{%- endfor %}
+  </main>
+
+  <footer id="contact">
+    <div class="foot-main">
+      <h2>Contact</h2>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p>{{ site.addressline1 }}<br>{{ site.addressline2 }}</p>
+    </div>
+    <div class="foot-side">
+      <a href="https://comp.anu.edu.au/people/shoaib-akram/">ANU profile</a>
+      <a href="https://scholar.google.com/citations?user=vwB9Q54AAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/shoaib-akram-58999211b/">LinkedIn</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+    <p class="fine">© Shoaib Akram · School of Computing, Australian National University</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  // Mark the author's own name in publication author lines.
+  document.querySelectorAll('.pubs li').forEach(function (li) {
+    li.innerHTML = li.innerHTML.replace(/(Shoaib Akram|S\. Akram)(?![^<]*<\/strong>)/g, '<span class="me">$1</span>');
+  });
+  var bar = document.querySelector('.bar');
+  window.addEventListener('scroll', function () { bar.classList.toggle('lifted', window.scrollY > 8); }, { passive: true });
+  // Underline the nav item for the section in view.
+  var links = {};
+  document.querySelectorAll('.bar nav a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  var alias = { about: 'top', alumni: 'students', service: 'teaching' };
+  function mark(id) {
+    id = alias[id] || id;
+    if (!links[id]) return;
+    Object.values(links).forEach(function (l) { l.removeAttribute('aria-current'); });
+    links[id].setAttribute('aria-current', 'true');
+  }
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      if (e.target.classList.contains('hero')) return mark('top');
+      var h = e.target.id === 'contact' ? e.target : e.target.querySelector('h2[id]');
+      if (h) mark(h.id);
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  document.querySelectorAll('.sec, .hero, #contact').forEach(function (s) { io.observe(s); });
+})();
+</script>
+</body>
+</html>
