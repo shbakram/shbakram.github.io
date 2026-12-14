@@ -1,10 +1,9 @@
 ---
-layout: elegant
+layout: vics-page
 title: Teaching Slides
+section: teaching
 permalink: /slides/
 ---
-
-[← Back to home](/)
 
 Lecture slides for courses I have designed and taught at the Australian National University.
 {: .bio}

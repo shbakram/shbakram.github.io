@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ page.title }} · Shoaib Akram</title>
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16151a" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/vics.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="{{ '/' | relative_url }}">Shoaib Akram</a>
+    <nav aria-label="Site">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/#news' | relative_url }}">News</a>
+      <a href="{{ '/#research' | relative_url }}">Research</a>
+      <a href="{{ '/#publications' | relative_url }}">Publications</a>
+      <a href="{{ '/#students' | relative_url }}">People</a>
+      <a href="{{ '/#teaching' | relative_url }}"{% if page.section == 'teaching' %} aria-current="page"{% endif %}>Teaching</a>
+      <a href="{{ '/#elsewhere' | relative_url }}">Beyond the Lab</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="page-head">
+    <div class="page-title">
+      <a class="crumb" href="{{ '/' | relative_url }}"><span aria-hidden="true">←</span> Home</a>
+      <h1>{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="page-sub">{{ page.subtitle }}</p>{% endif %}
+    </div>
+    <figure class="mascot mascot-sm">
+      <a href="{{ '/#students' | relative_url }}" aria-label="The VICS research group">{% include vics-echidna.svg %}</a>
+      <figcaption><a href="{{ '/#students' | relative_url }}"><b>VICS</b></a> <span>— Vertically Integrated Computer Systems</span></figcaption>
+    </figure>
+  </section>
+
+  <main id="main" class="sec page-body">
+{{ content }}
+  </main>
+
+  <footer id="contact">
+    <div class="foot-main">
+      <h2>Contact</h2>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p>{{ site.addressline1 }}<br>{{ site.addressline2 }}</p>
+    </div>
+    <div class="foot-side">
+      <a href="https://comp.anu.edu.au/people/shoaib-akram/">ANU profile</a>
+      <a href="https://scholar.google.com/citations?user=vwB9Q54AAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/shoaib-akram-58999211b/">LinkedIn</a>
+      <a href="#">Back to top ↑</a>
+    </div>
+    <p class="fine">© Shoaib Akram · School of Computing, Australian National University</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var bar = document.querySelector('.bar');
+  window.addEventListener('scroll', function () { bar.classList.toggle('lifted', window.scrollY > 8); }, { passive: true });
+})();
+</script>
+</body>
+</html>

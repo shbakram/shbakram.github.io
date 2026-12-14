@@ -191,3 +191,21 @@ footer p{margin:0 0 6px}
   .hero{grid-template-columns:auto 1fr}
   .hero-text{border:0}
 }
+
+/* ---------- Inner pages (vics-page layout) ---------- */
+.page-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);align-items:end;gap:24px 48px;
+  padding:clamp(28px,4vw,40px) 0 clamp(22px,3vw,30px);position:relative}
+.page-head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--accent) 8%,var(--accent) 92%,transparent)}
+.crumb{display:inline-block;font:500 14px/1 var(--sans);color:var(--muted);text-decoration:none;margin-bottom:18px}
+.crumb:hover{color:var(--accent)}
+.page-title h1{white-space:normal}
+.page-sub{font:400 clamp(17px,1.6vw,19.5px)/1.5 var(--serif);color:var(--soft);margin:12px 0 0;max-width:38em}
+.mascot-sm figcaption{font-size:15px}
+.page-body{border-top:0}
+.page-body>p.bio:first-child{font-size:clamp(17.5px,1.6vw,19.5px);color:var(--fg)}
+.page-body h3:first-of-type{margin-top:1.4em}
+@media (max-width:760px){
+  .page-head{grid-template-columns:1fr}
+  .mascot-sm{max-width:300px}
+}
