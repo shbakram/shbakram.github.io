@@ -33,6 +33,7 @@ Profile & Resources
 
 ## News {#news}
 
+- Hard work pays off! Iacovos Kolokasis (ASPLOS'23, PLDI'26) just started as a Senior Software Engineer at Oracle working on the OpenJDK Garbage Collection team, with a focus on G1 GC!  
 - I am serving on the Program committee for [International Symposium on High-Performance Parallel and Distributed Computing (HPDC)](https://hpdc.sci.utah.edu/2027/), 2027.
 - I am serving on the Program committee for [International Symposium on Computer Architecture (ISCA)](https://iscaconf.org/isca2027/), 2027.
 - Giving a talk on heap resizing at [SAPLING 2026](https://comp.anu.edu.au/sapling/2026/index.html) to be held at ANU. 
@@ -104,7 +105,7 @@ I am also looking for students with a background in computer architecture.
   `PLDI 2026` [YouTube Talk](https://www.youtube.com/watch?v=GX6PElcL3Do&t=313s)
 - **Rehan Qasim**\
   *Ph.D. student, 2027 –*\
-  Research Topic: TBD
+  Research Topic: Compiler Optimizations for ML
 {: .people}
 
 ## VICS Alumni {#alumni}
@@ -248,7 +249,7 @@ Lecture slides for COMP2300/ENGN2219 and COMP3710 are available on the [Teaching
   **FlexHeap: Dynamic I/O-Aware Heap Resizing for Managed Applications**\
   Iacovos G. Kolokasis, Shoaib Akram, Foivos Zakkak, Polyvios Pratikakis, and Angelos Bilas\
   ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI), 2026.\
-  [PDF pre-print](assets/papers/pldi26-final.pdf) · [PDF slides](assets/slides/smartsweep_mplr25_kolokasis.pdf)
+  [PDF pre-print](assets/papers/pldi26-final.pdf) · [PDF slides](assets/slides/flexheap_pldi26.pdf)
 - *MPLR 2025*\
   **SmartSweep: Efficient Space Reclamation in Tiered Managed Heaps**\
   Iacovos G. Kolokasis, Konstantinos Delis, Shoaib Akram, Foivos Zakkak, Polyvios Pratikakis, and Angelos Bilas\
