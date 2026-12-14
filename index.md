@@ -33,6 +33,7 @@ Profile & Resources
 
 ## News {#news}
 
+- Rehan Qasim (AI Compiler Engineer @ 10xEngineers) will join VICS as a PhD student in January 2027. He is a gold medalist at UET Lahore. Welcome Rehan!
 - Hard work pays off! Iacovos Kolokasis (ASPLOS'23, PLDI'26) is now a Senior Software Engineer at Oracle working alongside the OpenJDK Garbage Collection team, with a focus on G1 GC!  
 - I am serving on the program committee for [International Symposium on High-Performance Parallel and Distributed Computing (HPDC)](https://hpdc.sci.utah.edu/2027/), 2027.
 - I am serving on the program committee for [International Symposium on Computer Architecture (ISCA)](https://iscaconf.org/isca2027/), 2027.
