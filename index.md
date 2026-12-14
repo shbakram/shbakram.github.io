@@ -33,7 +33,7 @@ Profile & Resources
 
 ## News {#news}
 
-- Hard work pays off! Iacovos Kolokasis (ASPLOS'23, PLDI'26) just started as a Senior Software Engineer at Oracle working on the OpenJDK Garbage Collection team, with a focus on G1 GC!  
+- Hard work pays off! Iacovos Kolokasis (ASPLOS'23, PLDI'26) is now a Senior Software Engineer at Oracle working alongside the OpenJDK Garbage Collection team, with a focus on G1 GC!  
 - I am serving on the Program committee for [International Symposium on High-Performance Parallel and Distributed Computing (HPDC)](https://hpdc.sci.utah.edu/2027/), 2027.
 - I am serving on the Program committee for [International Symposium on Computer Architecture (ISCA)](https://iscaconf.org/isca2027/), 2027.
 - Giving a talk on heap resizing at [SAPLING 2026](https://comp.anu.edu.au/sapling/2026/index.html) to be held at ANU. 
