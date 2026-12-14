@@ -33,14 +33,14 @@ Profile & Resources
 
 ## News {#news}
 
+- I will be teaching an [advanced computer architecture](https://programsandcourses.anu.edu.au/course/comp4045) course in Semester 1, 2027. Please check the tentative [outline](assets/papers/outline4045.pdf). It will feature a mix of classical and emerging topics on the subject.
 - Rehan Qasim (AI Compiler Engineer @ 10xEngineers) will join VICS as a PhD student in January 2027. He is a gold medalist at UET Lahore. Welcome Rehan!
 - Hard work pays off! Iacovos Kolokasis (ASPLOS'23, PLDI'26) is now a Senior Software Engineer at Oracle working alongside the OpenJDK Garbage Collection team, with a focus on G1 GC!  
 - I am serving on the program committee for [International Symposium on High-Performance Parallel and Distributed Computing (HPDC)](https://hpdc.sci.utah.edu/2027/), 2027.
 - I am serving on the program committee for [International Symposium on Computer Architecture (ISCA)](https://iscaconf.org/isca2027/), 2027.
-- Giving a talk on heap resizing at [SAPLING 2026](https://comp.anu.edu.au/sapling/2026/index.html) to be held at ANU. 
-- Check out our [PLDI 2026 paper](https://dl.acm.org/doi/10.1145/3808247) on heap resizing for I/O-intensive applications running on top of the JVM.
+- I gave a [talk](assets/slides/flexheap_pldi26.pdf) on heap resizing at [SAPLING 2026](https://comp.anu.edu.au/sapling/2026/index.html) held at ANU. 
+- We have a [PLDI 2026 paper](https://dl.acm.org/doi/10.1145/3808247) on heap resizing for I/O-intensive applications running on top of the JVM.
 - I am the poster co-chair for [ASPLOS 2027](https://www.asplos-conference.org/asplos2027/committee/#organizing-committee).
-- I will be teaching an [advanced computer architecture](https://programsandcourses.anu.edu.au/course/comp4045) course in Semester 1, 2027. Please check the tentative [outline](assets/papers/outline4045.pdf).
 {: .news}
 
 ## Research {#research}
