@@ -3,7 +3,7 @@ layout: vics
 title: Shoaib Akram
 ---
 
-I am a **Senior Lecturer** (*US equivalent: Associate Professor*) in the School of Computing at the **Australian National University (ANU)** in Canberra, where I have been since *2020*{: .y}. I received my **Ph.D.** (*2019*{: .y}) in Computer Science and Engineering from **Ghent University** (Belgium) under the supervision of [Lieven Eeckhout](https://users.elis.ugent.be/~leeckhou/), and hold an **M.S.** (*2009*{: .y}) in Electrical and Computer Engineering from the **University of Illinois Urbana-Champaign** (USA).
+I am a **Senior Lecturer** (*US equivalent: Associate Professor*) in the School of Computing at the **Australian National University (ANU)** in Canberra, where I have been since *2020*{: .y}. I received my **PhD** (*2019*{: .y}) in Computer Science and Engineering from **Ghent University** (Belgium) under the supervision of [Lieven Eeckhout](https://users.elis.ugent.be/~leeckhou/), and hold an **M.S.** (*2009*{: .y}) in Electrical and Computer Engineering from the **University of Illinois Urbana-Champaign** (USA).
 {: .bio}
 
 I received the **Fulbright Scholarship** from the U.S. government (*2007–2009*{: .y}, [University of Illinois](https://illinois.edu/)) and a **Marie Curie Fellowship** from the EU Commission (*2010–2012*{: .y}, [FORTH-ICS](https://www.ics.forth.gr/), Crete).
@@ -12,7 +12,7 @@ I received the **Fulbright Scholarship** from the U.S. government (*2007–2009*
 I am interested in **computer systems** in general and **memory and storage systems** in particular. My research approach intersects the boundary between the **hardware, OS, and language runtime**.
 {: .bio}
 
-I lead the [**V**ertically **I**ntegrated **C**omputer **S**ystems (**VICS**)](#students) research group.
+I lead the [**V**ertically **I**ntegrated **C**omputer **S**ystems (**VICS**)](#students) research group. **Looking for an Honours or PhD project?** [See current openings](#join).
 {: .bio}
 
 I regularly serve on the program committees of the leading computer architecture and systems conferences, including MICRO, HPCA, ISCA and ASPLOS.
@@ -74,36 +74,65 @@ Thanks to generous support from ANU start-up funding, I have built an in-house r
 <a class="btn" href="assets/slides/infrastructure-guide.pdf">Infrastructure guide <span aria-hidden="true">→</span></a>
 </div>
 
+## Join VICS {#join}
+
 <div class="join" markdown="1">
 <div markdown="1">
 ### Honours projects
 
-I welcome ANU students looking for Honours projects. My projects need a good grasp of algorithms and strong programming skills in one of C, C++, Java, Python or Rust. My students build prototypes, either from scratch or by modifying production software, with a current focus on the memory and storage hierarchy.
+**Build stuff** Server hardware continues to evolve (especially storage) and applications must adapt to fully exploit the available resources.  My Honours students build working prototypes, either from scratch or by changing production software such as Lucene and the Java Virtual Machine, and test them on real hardware in our [in-house lab](assets/slides/infrastructure-guide.pdf).
 
-If you did well in COMP1110 and COMP2300 (ENGN2219 from 2022 onward), I encourage you to get in touch. Students who finish Honours with me share a passion for computer systems and pick up new skills along the way, especially in operating systems and storage hardware.
+**Recent projects**
+
+- ZTera: extending Java heaps using compressed memory
+- APCache: an adaptive cache in heterogeneous memory for search indices
+- Low-overhead speculative taint tracking
+- Or bring your own idea in memory and storage systems
+
+**What you'll gain**
+
+- Hands-on experience with operating systems, language runtimes and modern memory and storage hardware
+- A substantial research project to show employers or PhD committees. Three VICS students have received the ANU University Medal. [Browse past projects and reports](#alumni).
+
+**Is it a good fit?** You're a strong fit if you did well in [COMP1110](https://programsandcourses.anu.edu.au/course/comp1110) and [COMP2300](https://programsandcourses.anu.edu.au/course/comp2300) (or [ENGN2219](https://programsandcourses.anu.edu.au/course/engn2219) from 2022 onward), have a good grasp of algorithms, and program confidently in one of C, C++, Java, Python or Rust. Curiosity about how computers and systems software work under the hood matters more than previous research experience.
+
+<a class="btn" href="mailto:shoaib.akram@anu.edu.au?subject=Honours%20project%20enquiry">Email me about Honours <span aria-hidden="true">→</span></a>
+
+Please include your transcript, a few lines on what interests you, and a link to some code you're proud of.
 </div>
 <div markdown="1">
-### Ph.D. student openings
+### PhD openings
 
-We have openings for Ph.D. students in the VICS research group. Our research calls for strong system-building skills: our students regularly customise industrial-strength software such as Apache Spark, Lucene, OpenJDK and the Linux kernel.
+**Work on real systems and publish at top venues.** VICS has openings for PhD students. Our research needs strong system-building skills: our students regularly customise industrial-strength software such as Apache Spark, Lucene, OpenJDK and the Linux kernel, and publish their work at venues such as ASPLOS and PLDI.
 
-I am also looking for students with a background in computer architecture.
+**Where it leads**
+
+- Iacovos Kolokasis (ASPLOS'23, PLDI'26) was a Meta PhD Fellow and is now a Senior Software Engineer at Oracle, working with the OpenJDK garbage collection team.
+- [Meet our current PhD students](#students).
+
+**Is it a good fit?** You enjoy building and measuring performance of real and simulated systems and you have strong programming skills. I am especially keen to hear from students with a background in computer architecture.
+
+<a class="btn" href="mailto:shoaib.akram@anu.edu.au?subject=PhD%20enquiry">Email me about a PhD <span aria-hidden="true">→</span></a>
+
+Please include your CV, your transcripts and a short note on the research problems that interest you.
 </div>
 </div>
 
-## Ph.D. Students {#students}
+## PhD Students {#students}
 
 - **Jackson Kilrain-Mottram**\
-  *Ph.D. student, 2024 –*\
+  *PhD student, 2024 –*\
   Thesis Topic: Effective Operation Scheduling for Distributed Storage Systems
 - **[Iacovos Kolokasis](https://www.csd.uoc.gr/~kolokasis/)**\
-  *Ph.D. co-advisor with [Angelos Bilas](http://users.ics.forth.gr/~bilas/), University of Crete, 2020 – 2027*\
+  *PhD co-advisor with [Angelos Bilas](http://users.ics.forth.gr/~bilas/), University of Crete, 2020 – 2027*\
   Thesis Topic: Efficient Storage-Aware Heap Management for the Java Virtual Machine\
+  `Data+AI Summit 2021` [Presentation](https://www.youtube.com/watch?v=O1PzEmUJ-X0&ab_channel=Databricks) · [PDF slides](assets/slides/kolokasis_spark_summit_final.pdf)\
+  `PhD Workshop at Microsoft Research Cambridge` [Poster](assets/microsoft-poster.pdf)\
   `Meta PhD Fellow, 2022` [Bio](https://research.facebook.com/fellows/kolokasis-iacovos-g/)\
   `ASPLOS 2023` [YouTube Talk](https://www.youtube.com/watch?v=2fSqvkNk07M)\
   `PLDI 2026` [YouTube Talk](https://www.youtube.com/watch?v=GX6PElcL3Do&t=313s)
 - **Rehan Qasim**\
-  *Ph.D. student, 2027 –*\
+  *PhD student, 2027 –*\
   Research Topic: Compiler Optimizations for ML
 {: .people}
 
