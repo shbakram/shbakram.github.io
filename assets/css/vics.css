@@ -209,3 +209,22 @@ footer p{margin:0 0 6px}
   .page-head{grid-template-columns:1fr}
   .mascot-sm{max-width:300px}
 }
+
+/* Award page */
+.award{position:relative;text-align:center;background:var(--panel);border-radius:12px;
+  padding:clamp(30px,5vw,48px) clamp(20px,5vw,56px) clamp(26px,4vw,40px);margin:clamp(24px,4vw,36px) auto clamp(28px,4vw,40px);max-width:44em;
+  border:1px solid var(--rule-strong);box-shadow:inset 0 0 0 7px var(--panel),inset 0 0 0 8px var(--rule)}
+.award::before{content:"";position:absolute;left:50%;top:0;width:72px;height:3px;transform:translateX(-50%);background:var(--accent);border-radius:0 0 3px 3px}
+.award-seal{width:58px;height:auto;display:block;margin:0 auto 16px}
+.sec .award p{max-width:none;margin:0}
+.sec .award .award-kicker{font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.sec .award .award-name{font:600 clamp(26px,3.4vw,36px)/1.2 var(--serif);color:var(--fg);margin-top:12px}
+.sec .award .award-for{font:500 16px/1.4 var(--sans);color:var(--soft);margin-top:10px}
+.sec .award .award-cite{font:italic 400 clamp(18px,1.9vw,21px)/1.55 var(--serif);color:var(--soft);
+  max-width:30em;margin:22px auto 0;padding-top:20px;border-top:1px solid var(--rule)}
+.sec .award .award-by{font:500 14px/1 var(--sans);color:var(--muted);margin-top:14px}
+@media print{.award{box-shadow:none}}
+
+/* Gold award text in News, set apart from the red accent */
+.award-text{color:#8a5a00;font-weight:600}
+@media (prefers-color-scheme:dark){.award-text{color:#e8b84a}}

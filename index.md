@@ -33,6 +33,7 @@ Profile & Resources
 
 ## News {#news}
 
+- My COMP2300 **CPU Design Assignment** won a <span class="award-text">2026 CSS Nifty Assessment Award</span>. Students nominate the assessments, and the college's student experience panel recognises those they find engaging, innovative and impactful. Thank you to everyone who nominated it! And thanks to the brilliant tutors over the years who helped design and revise it.
 - I will be teaching an [advanced computer architecture](https://programsandcourses.anu.edu.au/course/comp4045) course in Semester 1, 2027. Please check the tentative [outline](assets/papers/outline4045.pdf). It will feature a mix of classical and emerging topics on the subject.
 - Rehan Qasim (AI Compiler Engineer @ 10xEngineers) will join VICS as a PhD student in January 2027. He is a gold medalist at UET Lahore. Welcome Rehan!
 - Hard work pays off! Iacovos Kolokasis (ASPLOS'23, PLDI'26) is now a Senior Software Engineer at Oracle working alongside the OpenJDK Garbage Collection team, with a focus on G1 GC!  
@@ -80,7 +81,7 @@ Thanks to generous support from ANU start-up funding, I have built an in-house r
 <div markdown="1">
 ### Honours projects
 
-**Build stuff** Server hardware continues to evolve (especially storage) and applications must adapt to fully exploit the available resources.  My Honours students build working prototypes, either from scratch or by changing production software such as Lucene and the Java Virtual Machine, and test them on real hardware in our [in-house lab](assets/slides/infrastructure-guide.pdf).
+**Build the systems that make computers fast.** Every application depends on how data moves between CPU caches, memory and storage. My Honours students work on exactly that. They build working prototypes, either from scratch or by changing production software such as Lucene and the Java Virtual Machine, and test them on real hardware in our [in-house lab](assets/slides/infrastructure-guide.pdf).
 
 **Recent projects**
 
@@ -94,7 +95,7 @@ Thanks to generous support from ANU start-up funding, I have built an in-house r
 - Hands-on experience with operating systems, language runtimes and modern memory and storage hardware
 - A substantial research project to show employers or PhD committees. Three VICS students have received the ANU University Medal. [Browse past projects and reports](#alumni).
 
-**Is it a good fit?** You're a strong fit if you did well in [COMP1110](https://programsandcourses.anu.edu.au/course/comp1110) and [COMP2300](https://programsandcourses.anu.edu.au/course/comp2300) (or [ENGN2219](https://programsandcourses.anu.edu.au/course/engn2219) from 2022 onward), have a good grasp of algorithms, and program confidently in one of C, C++, Java, Python or Rust. Curiosity about how computers and systems software work under the hood matters more than previous research experience.
+**Is it a good fit?** You're a strong fit if you did well in [COMP1110](https://programsandcourses.anu.edu.au/course/comp1110) and [COMP2300](https://programsandcourses.anu.edu.au/course/comp2300) (or [ENGN2219](https://programsandcourses.anu.edu.au/course/engn2219) from 2022 onward), have a good grasp of algorithms, and program confidently in one of C, C++, Java, Python or Rust. Curiosity about how computers work under the hood matters more than previous research experience.
 
 <a class="btn" href="mailto:shoaib.akram@anu.edu.au?subject=Honours%20project%20enquiry">Email me about Honours <span aria-hidden="true">→</span></a>
 
@@ -110,7 +111,7 @@ Please include your transcript, a few lines on what interests you, and a link to
 - Iacovos Kolokasis (ASPLOS'23, PLDI'26) was a Meta PhD Fellow and is now a Senior Software Engineer at Oracle, working with the OpenJDK garbage collection team.
 - [Meet our current PhD students](#students).
 
-**Is it a good fit?** You enjoy building and measuring performance of real and simulated systems and you have strong programming skills. I am especially keen to hear from students with a background in computer architecture.
+**Is it a good fit?** You enjoy building and measuring real systems and you have strong programming skills. I am especially keen to hear from students with a background in computer architecture.
 
 <a class="btn" href="mailto:shoaib.akram@anu.edu.au?subject=PhD%20enquiry">Email me about a PhD <span aria-hidden="true">→</span></a>
 
@@ -227,7 +228,7 @@ Please include your CV, your transcripts and a short note on the research proble
 
 I teach courses related to computer systems, (micro)architecture, and systems programming. I designed a number of courses from scratch. The computer microarchitecture course is an advanced (graduate level) course. COMP2310 is ANU's systems programming course. COMP2300 and ENGN2219 are our introductory computer systems courses. 
 
-Lecture slides for COMP2300/ENGN2219 and COMP3710 are available on the [Teaching Slides](slides/) page.
+Lecture slides for COMP2300/ENGN2219 and COMP3710 are available on the [Teaching Slides](slides/) page. My COMP2300 CPU Design Assignment received a [2026 CSS Nifty Assessment Award](awards/nifty-2026/).
 
 - **Semester 1, 2027** · [Parallel Computer Architecture (COMP4045)](https://programsandcourses.anu.edu.au/course/comp4045)
 - **Semester 1, 2023–2026** · [Computer Architecture (COMP2300/ENGN2219)](https://cs.anu.edu.au/courses/comp2300/)
