@@ -100,6 +100,10 @@ ul.news,ul.pubs,ul.people,ul.ser{list-style:none;padding:0;margin:0 0 1em}
 .news li:first-child:hover::before{animation:hop .5s cubic-bezier(.3,1.5,.5,1)}
 @keyframes hop{0%{transform:none}40%{transform:translateY(-5px) rotate(-4deg)}100%{transform:none}}
 @keyframes sniff{0%,72%,100%{transform:none}78%{transform:rotate(-7deg)}84%{transform:rotate(-2deg)}90%{transform:rotate(-7deg)}96%{transform:none}}
+/* Book cover beside a news item */
+.news li:has(.news-cover){display:flow-root}
+.news .news-cover{float:right;width:96px;height:auto;margin:3px 0 6px 18px;border-radius:3px;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+@media (max-width:760px){.news .news-cover{width:72px;margin-left:12px}}
 @media (prefers-reduced-motion:reduce){.news li::before,.news li:hover::before,.news li:first-child::before{animation:none}}
 
 /* Research highlights table */
